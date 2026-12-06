@@ -1,0 +1,6 @@
+{
+  "64102": {"slug": "bayonne", "gtfs": [{"tag": "txiktxak", "url": "https://www.data.gouv.fr/api/1/datasets/r/a6c39f5b-9e05-4dc6-be13-f2620ff73216"}]},
+  "64122": {"slug": "biarritz", "gtfs": [{"tag": "txiktxak", "url": "https://www.data.gouv.fr/api/1/datasets/r/a6c39f5b-9e05-4dc6-be13-f2620ff73216"}]},
+  "64024": {"slug": "anglet", "gtfs": [{"tag": "txiktxak", "url": "https://www.data.gouv.fr/api/1/datasets/r/a6c39f5b-9e05-4dc6-be13-f2620ff73216"}]},
+  "64445": {"slug": "pau", "gtfs": [{"tag": "idelis", "url": "https://www.data.gouv.fr/api/1/datasets/r/25c5caff-fb19-4358-bb83-7f18d320bea8"}]}
+}
