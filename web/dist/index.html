@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bayonne en 7 couches</title>
+  <meta name="description" content="Lire une ville comme un urbaniste : Bayonne décomposée en 7 couches SIG (fond, voirie, sols, bâti 3D, verdure, transports, risques) avec des données 100 % ouvertes.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0d131e">
+  <meta property="og:title" content="Bayonne en 7 couches">
+  <meta property="og:description" content="Lire une ville comme un urbaniste, avec des données 100 % ouvertes.">
+  <meta property="og:image" content="og/bayonne.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="data/bayonne/meta.json" as="fetch" crossorigin>
+  <script type="module" crossorigin src="./assets/index-CfnXA6r_.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BGf5PQ8L.css">
+</head>
+<body>
+  <a class="skip" href="#generateur" id="skip-link">Aller au générateur</a>
+  <header class="bar">
+    <a class="brand" href="./" aria-label="Accueil"><span class="brand-mark" aria-hidden="true"></span><span id="brand-name">7 couches</span></a>
+    <div class="bar-tools">
+      <label class="sr-only" for="lang-select" id="lang-label">Langue</label>
+      <select id="lang-select" class="lang">
+        <option value="fr">FR</option><option value="en">EN</option><option value="es">ES</option>
+      </select>
+    </div>
+  </header>
+
+  <div id="stage" role="img" aria-label="Vue 3D isométrique des couches de la ville">
+    <img id="stage-img" src="og/bayonne-pile.webp" alt="" width="900" height="1000" fetchpriority="low" decoding="async">
+  </div>
+  <p id="stage-msg" class="stage-msg" hidden></p>
+
+  <nav class="pile" id="pile" aria-label="Couches"></nav>
+
+  <main id="story">
+    <section class="step hero" data-step="hero" id="intro">
+      <div class="card hero-card">
+        <p class="eyebrow" id="hero-kicker">Lire une ville comme un urbaniste</p>
+        <h1 id="hero-title">Bayonne en 7 couches</h1>
+        <p class="lede" id="hero-intro">Fond, voirie, sols, bâti, verdure, transports, risques : sept calques SIG empilés un par un, calculés uniquement avec des données ouvertes.</p>
+        <p class="scroll-cue" aria-hidden="true"><span id="hero-scroll">Faites défiler</span> <span class="arrow">↓</span></p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

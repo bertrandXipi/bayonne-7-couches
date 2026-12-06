@@ -1,0 +1,26 @@
+[
+ {
+  "slug": "bayonne",
+  "nom": "Bayonne",
+  "insee": "64102",
+  "population": 54306
+ },
+ {
+  "slug": "anglet",
+  "nom": "Anglet",
+  "insee": "64024",
+  "population": 43271
+ },
+ {
+  "slug": "biarritz",
+  "nom": "Biarritz",
+  "insee": "64122",
+  "population": 26206
+ },
+ {
+  "slug": "pau",
+  "nom": "Pau",
+  "insee": "64445",
+  "population": 80441
+ }
+]
